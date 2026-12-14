@@ -8,6 +8,10 @@
 2. Describe what you see in the cast or photograph and how the reconstruction differs.
 3. Link to the source, with a page, figure or photograph number where possible. Distinguish visible details from proposed restorations. Link to restricted material instead of uploading it.
 
+## Catalogue corrections
+
+For the [Hugging Face catalogue](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue), give the table name, record identifier and dataset revision. A scene can belong to several plates. Include the source locator and the specific change you propose. The catalogue contains metadata only. Please link to the source record and leave third-party files with their publisher.
+
 ## Viewer issues
 
 Include your browser, device, orientation, steps to reproduce, expected result and what happened. A screenshot with personal information removed can help. For rendering issues, note the surface, quality setting, weather and time of day.

@@ -25,6 +25,14 @@ Open [Winged Victory](https://trajans-column.vercel.app/#plate-57). In Spiral mo
 - **Drone** lets you fly across the court. Use WASD to move, E to rise and Q to descend. On touch screens, use the stick and height arrows.
 - **Atmosphere** changes weather, light and crowd motion. Press M or tap the speaker for sound.
 
+## Research data
+
+[Explore the catalogue on Hugging Face](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue) · [Browse the six tables](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue/viewer) · [Download edition 1.0](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue/tree/a919ed83717e759d8c42dee2251606a98b54a7b3)
+
+The 704 records connect 155 scenes to 110 photographic plates through 204 associations. They also cover four pedestal faces, 116 fitted sections and 115 joins. Use the three-digit identifiers in `memberships` to follow one episode across multiple plates. For example, [scene 145](https://trajans-column.vercel.app/#scene-145) spans [105](https://trajans-column.vercel.app/plates.html#105) and [106](https://trajans-column.vercel.app/plates.html#106).
+
+Burconsult’s original catalogue metadata is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [dataset card](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue#attribution-and-corrections) explains attribution and limitations. Image files, models, source texts, audio and code have separate terms. The reconstruction illustrates hypotheses about the relief and its colour.
+
 ## Run locally
 
 The repository contains the static web release. It has no package install, build step or API key requirement. Serve it over HTTP so the viewer can fetch its models and textures.
@@ -38,6 +46,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 Open [the local viewer](http://127.0.0.1:8000/). Use a browser with WebGL 2. For a lighter experience, choose **Light** in Atmosphere or open the [plate browser](http://127.0.0.1:8000/plates.html), which works without WebGL.
 
 The site deploys from the repository root using [vercel.json](vercel.json). The 3D bundle is compiled. Model authoring files and film projects are kept separately.
+
+The public viewer uses [cookie-free page counts](https://trajans-column.vercel.app/sources.html#privacy) on the production host only. Local copies, previews and forks do not report visits.
 
 ## Evidence and reuse
 

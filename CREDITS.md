@@ -2,6 +2,10 @@
 
 A noncommercial historical visualisation by [Burconsult](https://x.com/burconsult). The [illustrated sources](sources.html) document the evidence and competing interpretations. The [visitor’s guide](methods.html) explains the controls, reconstruction process and visual comparisons. [Compare the plates](plates.html) to inspect all 110 pairs.
 
+## Catalogue metadata
+
+Burconsult, [*Trajan’s Column. Plate and scene concordance*](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue), [edition 1.0](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue/tree/a919ed83717e759d8c42dee2251606a98b54a7b3), 14 December 2026. The catalogue’s original metadata is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Burconsult, provide the dataset and licence links and indicate changes. This grant covers only original metadata. The photographs, source texts, reconstructions, models, code and audio have separate terms. [Full scope](https://huggingface.co/datasets/burconsult/Trajans-Column-Catalogue/blob/main/LICENSE.md).
+
 ## Adapted summit sculpture
 
 - Scan-the-World, [Bust of Emperor Trajan](https://doi.org/10.5281/zenodo.21377613), enriched dataset, normalized GLB. Details around the eyelids and lips were projected onto the full figure. A reduced fitted head and neck remain as a fallback.
