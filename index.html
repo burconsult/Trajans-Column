@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Trajan’s Column · Rome, AD 113</title>
+<meta name="description" content="See all four sides of the pedestal and follow 110 painted plates around Trajan’s Column in Rome. Compare the AD 113 interpretation with the cast photographs. By Burconsult.">
+<meta name="author" content="Burconsult"><meta name="theme-color" content="#1b1815"><link rel="icon" href="mark.svg">
+<meta property="og:title" content="Trajan’s Column"><meta property="og:description" content="Rome, AD 113. Explore an interpretation in colour."><meta property="og:image" content="media/skyline.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@burconsult"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--p:clamp(18px,3vw,58px);--cream:#fff7e4;--gold:#f1cf94;--line:#fffaeb2c;--smoke:rgba(27,26,25,.77)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#191919;color:#fffaf0;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+button,input{font:inherit;accent-color:var(--gold);cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;min-width:42px;padding:0 14px;color:inherit;border:0;background:none;border-radius:25px;transition:background .18s,color .18s,box-shadow .2s;-webkit-tap-highlight-color:transparent;font-weight:500}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:hover{background:#ffffff1e}button:active{background:#fff3}
+button[aria-pressed=true]{color:#241f17;background:linear-gradient(#fffcf4,#efe5d3);box-shadow:0 1px 4px #0705003d,inset 0 1px #fff}
+svg{height:20px;width:20px;display:block;pointer-events:none;flex-shrink:0}
+.glass,dialog{background:linear-gradient(130deg,#fff1,transparent 70%),var(--smoke);border:1px solid var(--line);box-shadow:inset 0 1px #fff2,0 6px 26px #150c0026,0 1px 3px #1a0e0026;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);border-radius:32px}
+.unit{display:flex;align-items:center;padding:5px;gap:2px}
+.icon{padding:0}.space{justify-content:space-between}
+#viewport,#shade,#loader,#veil{position:fixed;inset:0;outline:none}
+canvas{display:block;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+#shade{background:linear-gradient(#0d172b68,transparent 19%,transparent 77%,#180e0069);pointer-events:none}
+#veil{background:#281d13;opacity:0;pointer-events:none;transition:opacity .17s}
+header{display:flex;align-items:flex-start;justify-content:space-between;position:fixed;inset:calc(var(--p) + env(safe-area-inset-top)) var(--p) auto;pointer-events:none}
+header>div{display:flex;gap:10px;pointer-events:auto}
+h1,h2,p{margin:0;font-weight:400}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.036em;line-height:1.09}
+h1{font-size:clamp(29px,3.1vw,54px);text-shadow:0 2px 12px #190b0047}
+small{display:block;color:var(--gold);font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.17em}
+header small{font-size:11px;color:var(--cream);margin:0 0 7px 2px;letter-spacing:.22em;text-shadow:0 1px 6px #180e0099}
+#conditions{font-variant-numeric:tabular-nums;min-width:133px}
+#conditions>span:last-child svg{width:14px}
+#conditions[aria-expanded=true],#layers[aria-expanded=true]{background:#fff2}
+#rail{position:fixed;right:var(--p);top:50%;transform:translateY(-50%);flex-direction:column}
+hr{border:0;background:var(--line);margin:16px 0;height:1px}
+#rail hr{width:23px;margin:4px 0}
+footer{position:fixed;bottom:calc(var(--p) + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;flex-direction:column;gap:17px}
+nav{white-space:nowrap}nav button{padding:0 16px;height:47px}
+#hint{text-align:center;font-size:13px;text-shadow:0 1px 6px #000,0 1px 13px #0d0700c4;letter-spacing:.015em;white-space:nowrap}
+#hint b{font-weight:400;color:#fff9;margin:0 8px}
+.pop{position:fixed;right:var(--p);width:min(333px,100vw - var(--p)*2);padding:20px;top:calc(var(--p) + 68px + env(safe-area-inset-top));border-radius:24px;max-height:calc(100dvh - var(--p) - 92px);overflow-y:auto;--smoke:#191817e6}
+.row{display:flex;align-items:center;gap:10px}h2{font-size:29px}
+.pop .icon{margin:-6px -7px -6px 0}
+input[type=range]{margin:10px 0 4px;width:100%;height:25px}
+.choices{display:flex;gap:3px;padding:4px;background:#0003;border:1px solid #fff1;border-radius:18px;margin:12px 0 0}
+.choices button{flex:1;font-size:13px;padding:0 7px;border-radius:14px}
+#weather button{flex-direction:column;gap:5px;font-size:12px;padding:8px 2px}
+#hours{background:none;border:0;padding:0;margin:0}#hours button{font-size:12px;min-width:0;padding:0}
+output{font-variant-numeric:tabular-nums}
+.tog{padding:0 2px;width:100%;justify-content:space-between;border-radius:8px}
+.tog:after{content:'';width:32px;height:19px;border-radius:15px;background:radial-gradient(circle at 10px,#eee 6px,transparent 7px),#fff4}
+.tog[aria-checked=true]:after{background:radial-gradient(circle at 22px,#3b3021 6px,transparent 7px),var(--gold)}
+.read{font-size:14px;color:#f6efdfd9;line-height:1.55}
+.link{background:#fff1;border:1px solid #fff2;margin-top:14px;width:100%}
+#flight{display:flex;align-items:center;gap:14px;padding:6px 6px 6px 20px;font-size:13px;white-space:nowrap}
+#flight output{min-width:53px}
+#tour{background-color:#ffffff15;padding:0 13px}
+#tour svg{width:17px;height:17px}
+#flight .row{gap:5px}
+#flight{gap:7px}
+#weatherIcon{display:flex}
+@media(max-width:420px){#tour{padding:0 9px}#flight button{font-size:12px}#flight{padding-left:12px;gap:3px}#flight .row svg{display:none}#exit{padding:0 10px}}
+@media(max-width:345px){#flight{gap:0}#tour{gap:3px}}#exit{background:var(--cream);color:#241f17}
+#stick,#lift{display:none;touch-action:none;position:fixed;bottom:126px}
+#stick{border-radius:50%;width:107px;height:107px;left:var(--p);place-items:center;background-color:#16171682}
+#thumb{border-radius:50%;background:#fff8e6bb;width:38px;height:38px;box-shadow:0 2px 8px #0004}
+#lift{right:var(--p);flex-direction:column}#lift button{touch-action:none}
+#cross{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);border:1.5px solid white;border-radius:50%;width:9px;height:9px;box-shadow:0 0 3px #0009;pointer-events:none;display:none}
+.drone #cross{display:block}.drone #rail{display:none}
+dialog{color:inherit;--smoke:#161512e6;width:min(90vw,540px);padding:26px;max-height:88dvh;overscroll-behavior:contain;border-radius:24px;user-select:text}
+dialog::backdrop{background:#06080d80;backdrop-filter:blur(8px)}
+dialog .icon{background:#fff2}dialog p{margin-top:14px;color:#efe9df;line-height:1.55}
+dialog a{color:var(--gold)}dialog .row{margin-bottom:14px}
+#photo{width:fit-content;max-width:96vw;max-height:96dvh;padding:10px;border-radius:20px;text-align:center}
+#photo img{display:block;max-height:79dvh;max-width:90vw;border-radius:11px;margin:auto}
+#photo .row{margin:7px 3px 0 13px;text-align:left}
+#loader{background:radial-gradient(ellipse at 50% 0,#554538,#171513 80%);display:grid;align-content:center;justify-items:center;gap:19px}
+progress{width:172px;height:4px}
+@media(max-width:1050px){nav button{padding:0 12px;gap:6px}header>div{gap:5px}#conditions{min-width:0}#conditionName{display:none}}
+@media(max-width:900px){header .unit button{padding:0 9px}nav button{flex-direction:column;font-size:11px;gap:4px;min-width:62px;height:54px;padding:0 7px}#modes button{flex-direction:column;font-size:11px;gap:1px;padding:0;min-width:52px}#modes button svg{width:18px}#hint{font-size:12px}}
+@media(max-width:740px),(pointer:coarse){.drone #stick{display:grid}.drone #lift{display:flex}.drone #hint{font-size:0}.drone #hint:after{content:'Drag to look · Use the stick to fly';font-size:12px}}
+@media(max-width:740px){
+:root{--p:14px}
+header{display:block}header small{font-size:9px;margin:0 0 3px 1px}header h1{font-size:26px}
+header>div{margin-top:11px;justify-content:space-between}
+#rail{top:auto;transform:none;bottom:calc(115px + env(safe-area-inset-bottom))}
+#rail #plus,#rail #minus,#rail hr{display:none}
+nav{max-width:calc(100vw - 18px);width:453px;justify-content:space-between;border-radius:22px;padding:4px;gap:0}
+nav button{flex:1;font-size:10px;min-width:0;max-width:65px;height:49px;border-radius:17px;padding:1px 0}
+nav button svg{width:18px}footer{gap:11px}#hint{font-size:11px}
+.pop{top:calc(130px + env(safe-area-inset-top));max-height:calc(100dvh - 150px)}
+#conditions{margin-left:auto;padding:0 8px;gap:4px}#conditions>span:last-child{display:none}
+#tools{position:absolute;right:0;top:-1px;padding:2px}#tools button{padding:0}
+#tools #full{display:none}
+#modes button{flex-direction:row;gap:5px;min-width:0;padding:0 11px;font-size:13px}
+#shade{background:linear-gradient(#101b3185,transparent 22%,transparent 75%,#140a0075)}
+}
+@media(max-width:360px){#modes button{font-size:12px;padding:0 7px}#conditions{font-size:12px}nav button{font-size:9px}#flight{gap:6px;padding-left:10px}#hint b{margin:0 3px}#hint{display:none}}
+@media(max-height:560px){:root{--p:9px}#hint,header small,#rail #plus,#rail #minus,#rail hr{display:none}header h1{font-size:23px}nav button{height:40px;flex-direction:row;font-size:11px}#stick,#lift{bottom:78px}#rail{top:50%;bottom:auto}header>div{margin-top:0}.pop{top:67px;max-height:calc(100dvh - 76px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.clean :is(header,footer,#shade,#rail,#cross,#stick,#lift){display:none}
+#pictures .link{width:auto;display:block;margin:6px auto}
+#pictures:has(button) img{max-height:68dvh}
+a{color:inherit;text-decoration-color:#f1cf9499;text-underline-offset:4px}
+#byline{font-size:13px;display:flex;align-items:center;gap:10px;margin-top:10px;width:max-content;padding:6px 12px;pointer-events:auto;background:#191718ab;border-radius:20px;border:1px solid #fffbeb42;backdrop-filter:blur(10px)}
+#byline a{text-decoration:none}#byline a:hover{text-decoration:underline}#byline span{color:var(--gold)}
+#byline a:last-child{color:#ffe1a7}
+#loader{background:linear-gradient(0deg,#190f09ed,#1c120d69),url(media/skyline.jpg) center/cover;text-align:center;padding:22px;z-index:12}
+#loader p{max-width:30em}
+#loader progress{accent-color:var(--gold)}
+#loader button{border:1px solid var(--line)}
+#about a{display:inline-block}#about a:hover{color:#fff}
+#about .link{display:block;text-align:center;border-radius:16px;padding:11px 0;text-decoration:none}
+#veil{z-index:1}
+header,footer,#rail,#lift,#stick,.pop{z-index:2}.pop{z-index:3}
+@media(max-width:740px){#byline{position:absolute;top:2px;right:54px;padding:6px 9px;margin:0;font-size:12px}#byline span,#byline a:last-child{display:none}}
+@media(max-width:370px){#byline{font-size:11px;padding:5px 6px;right:51px}header h1{font-size:22px}}
+@media(max-height:560px){#byline{display:none}#rail{gap:0}#rail button{min-height:36px}}
+#sound[aria-pressed=true]{background:#f6d79c}
+#sound[aria-busy=true]{animation:pulse 1s ease-in-out infinite alternate}
+@keyframes pulse{to{opacity:.48}}
+#mix{padding-top:8px}#mix output{color:var(--gold)}
+#mix small{letter-spacing:.11em}#music{margin:3px 0}
+#studies{display:flex;gap:6px;margin-top:8px}
+#studies button{flex:1;border-radius:12px;padding:7px 5px;line-height:1.18;font-size:13px;background:#fff1;border:1px solid var(--line)}
+#studies button:hover{background:#fff3}
+#interpretation{font-size:12px;color:#eedcbb;margin-top:7px}
+#status{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(min-width:901px) and (max-width:1190px){nav button{padding:0 10px;font-size:13px}}
+@media(max-width:740px){nav button{min-width:0;max-width:60px}#rail{bottom:calc(104px + env(safe-area-inset-bottom))}}
+@media(max-width:380px){nav button{font-size:9px}}
+@media(max-height:560px){#rail{bottom:auto;top:50%;transform:translateY(-50%)}#rail .icon{min-height:33px}}
+.plateText{font-size:14px;max-width:57ch;margin:12px auto 0;text-align:left;padding:0 12px}
+#pictures:has(.plateNav) img{max-height:56dvh}
+.plateNav{display:flex;justify-content:space-between;align-items:center;gap:5px;padding-top:6px;font-size:13px}
+.plateNav button{font-size:20px;background:#fff1}
+#photoTitle{font-size:14px}
+#decebalus{color:var(--gold)}
+#plates,#compare{margin-top:7px}
+#visitRome{color:var(--gold);font-size:inherit;height:auto;padding:0}#visitRome:hover{text-decoration:underline}
+#cityBar{display:flex;align-items:center;padding:2px}
+#cityBar button{color:var(--gold);height:35px;width:40px;padding:0;font:26px Georgia,serif}
+#places{color:var(--cream);background:transparent;border:0;font:500 14px system-ui;text-align:center;padding:3px 6px;cursor:pointer}
+#places option{color:#241d13;background:#f6efe4}
+.drone footer{gap:10px}
+@media(max-width:740px){#visitRome,.drone.tracking #hint,.drone #hint{display:none!important}.drone footer{gap:6px}#lift,#stick{bottom:151px}}
+@media(max-height:560px){#stick,#lift{bottom:86px}.drone footer{gap:5px}}
+</style><link rel="stylesheet" href="spiral.css"></head><body>
+<main id="viewport" tabindex="0" aria-label="3D view. Open Help for controls."></main><div id="shade"></div><div id="veil"></div>
+<header><section><small>Rome &nbsp;·&nbsp; 12 May AD 113</small><h1>Trajan’s Column</h1><div id="byline"><button id="visitRome">Explore Rome</button><span>·</span><a href="sources.html" target="_blank" rel="noopener">Sources ↗</a><span>·</span><a href="https://x.com/burconsult" target="_blank" rel="noopener">@burconsult</a></div></section>
+<div>
+<div id="modes" class="unit glass"><button id="orbit" data-i="orbit" aria-pressed="true">Orbit</button><button id="spiral" data-i="spiral" aria-controls="trail" aria-pressed="false" title="Follow the spiral · S" aria-label="Spiral"><span>Spiral</span></button><button id="drone" data-i="drone" aria-pressed="false">Drone</button></div>
+<div class="glass unit"><button id="conditions" aria-expanded="false" aria-controls="sky"><span id="weatherIcon"></span><output id="hour"></output><span id="conditionName"></span><span data-i="down"></span></button></div>
+<div class="glass unit" id="tools"><button class="icon" id="help" data-i="help" title="Help and credits"></button><button id="full" class="icon" data-i="full" title="Full screen"></button></div>
+</div></header>
+<aside class="unit glass" id="rail"><button class="icon" id="plus" data-i="plus" title="Zoom in"></button><button class="icon" id="minus" data-i="minus" title="Zoom out"></button><hr><button class="icon" id="layers" data-i="layers" title="Frieze and surfaces" aria-controls="frieze" aria-expanded="false"></button><button id="sound" class="icon" data-i="silent" title="Enable sound · M" aria-pressed="false"></button><button id="still" class="icon" data-i="photo" title="Open still image"></button><button id="reset" class="icon" data-i="reset" title="Reset camera"></button></aside>
+<footer>
+<section id="trail" aria-label="Spiral navigation" class="glass" hidden>
+ <div id="readout">
+  <div id="jumpBox"><span id="place"></span><span data-i="down"></span><select id="jump" aria-label="Jump to a passage"></select></div>
+  <output id="level" for="position"></output>
+  <button id="quickSurface" title="Switch the relief surface"></button>
+  <button id="inspect" data-i="inspect" title="Plate · View the cast and compare AD 113">Plate</button>
+ </div>
+ <div id="shuttle">
+  <button class="icon" data-i="prev" id="backPlate" title="Previous position"></button>
+  <button class="icon" data-i="play" id="follow" title="Play spiral" aria-pressed="false"></button>
+  <button class="icon" data-i="next" id="forwardPlate" title="Next position"></button>
+  <input id="position" type="range" min="0" max="1" value="0" step="0.000001" aria-label="Travel up the spiral">
+  <button id="pace" title="Change speed">1×</button>
+ </div>
+</section>
+<div id="cityBar" class="glass" hidden><button id="westView" aria-label="Previous viewpoint">‹</button><select id="places" aria-label="Views of Rome"><option value="" disabled>Explore Rome</option></select><button id="eastView" aria-label="Next viewpoint">›</button></div>
+<div id="faces" class="glass unit" role="group" aria-label="Pedestal faces" hidden>
+ <button aria-label="SE · Southeast face with dedication" title="Southeast · Dedication and door">SE<span> · Dedication</span></button>
+ <button aria-label="NE · Northeast face" title="Northeast">NE</button>
+ <button aria-label="NW · Northwest face" title="Northwest">NW</button>
+ <button aria-label="SW · Southwest face" title="Southwest">SW</button>
+</div>
+<div id="hint"></div>
+<nav class="glass unit" aria-label="Camera views"></nav>
+<div class="glass" id="flight" hidden><span class="row"><span data-i="alt"></span><output id="height"></output></span><button id="tour" aria-pressed="false" title="Guided flight"></button><button id="home" title="Move to aerial view" data-i="reset" class="icon"></button><button id="exit">Exit flight</button></div>
+</footer>
+<div id="cross"></div><div id="stick" class="glass"><div id="thumb"></div></div><div class="unit glass" id="lift"><button data-i="up" class="icon" id="rise" title="Climb"></button><button data-i="down" class="icon" id="fall" title="Descend"></button></div>
+<div id="status" role="status"></div>
+<aside id="sky" class="glass pop" hidden>
+<div class="row space"><h2>Atmosphere</h2><button class="icon close" title="Close" data-i="close"></button></div>
+<hr><div class="row space"><small>Time of day</small><div class="row"><output id="clock"></output><button class="icon" id="play" title="Play day cycle" aria-pressed="false"></button></div></div>
+<input type="range" id="time" min="0" max="1439" step="1" value="545" aria-label="Time of day in minutes">
+<div class="choices" id="hours"><button data-t="360">Dawn</button><button data-t="720">Noon</button><button data-t="1110">Dusk</button><button data-t="1320">Night</button></div>
+<hr><small>Weather</small><div id="weather" class="choices"><button data-i="sun">Clear</button><button data-i="cloud">Cloud</button><button data-i="mist">Mist</button><button data-i="rain">Rain</button></div>
+<hr><div id="mix"><button class="tog" role="switch" aria-checked="false" id="audioSwitch">Soundscape</button>
+<label class="row space" for="music"><small>Music volume</small><output id="musicLevel" for="music">65%</output></label>
+<input type="range" min="0" max="100" id="music" value="65"></div>
+<hr><small>Render quality</small><div class="choices" id="quality"><button aria-pressed="true" title="Balance resolution and frame time">Auto</button><button aria-pressed="false" title="Lower pixel count for flight">Light</button><button aria-pressed="false" title="Higher resolution for detail">Fine</button></div>
+<hr><button role="switch" aria-checked="true" class="tog" id="sculptures">Dacian statues</button>
+<button role="switch" aria-checked="true" class="tog" id="citizens">Citizens</button><button role="switch" aria-checked="true" class="tog" id="motion">Ambient motion</button><button role="switch" aria-checked="true" class="tog" id="cinema">Cinema lens</button>
+</aside>
+<aside id="frieze" hidden class="glass pop">
+<div class="row space"><h2>The spiral</h2><button class="icon close" title="Close" data-i="close"></button></div>
+<hr><small>Surface</small><div class="choices" id="surface"><button>AD 113</button><button>Marble</button><button>Cast photos</button></div>
+<a class="atlasLink" href="plates.html" target="_blank" rel="noopener">Browse all 110 painted plates ↗</a>
+<hr><div class="row space"><small>Follow the relief</small><output id="info"></output></div>
+<input type="range" min="0" max="1" step="0.00001" id="strip" value="0" aria-label="Position on spiral">
+<div class="row space"><span>Danube</span><span>Final turn</span></div>
+<hr><p id="caption" class="read"></p><hr><small>Dacian studies</small>
+<div id="studies"><button id="envoys">Envoys</button><button id="capped">Capped</button><button id="bare">Bareheaded</button></div>
+<p id="interpretation">The four statues are placed here for comparison. Their positions are imagined.</p>
+<button class="link" id="decebalus">CXLV · Death of Decebalus</button>
+<button class="link" id="plates">Explore nine cast photographs</button>
+<button class="link" data-i="photo" id="compare">Victory · See cast and paint</button>
+</aside>
+<dialog id="about" aria-label="Explore the court"><div class="row space"><h2>Explore the court</h2><button class="icon close" data-i="close" title="Close"></button></div>
+<small>Orbit · 1 to 8</small><p>Pick a viewpoint, drag to turn and pinch or scroll to zoom. Choose <b>Base</b> to visit each of the four pedestal faces. The southeast face carries the dedication. Press 8 to study a Dacian statue and again to see its companion. Use the picture button for a still.</p>
+<hr><small>Spiral · S</small><p>Choose a scene from the title, drag the track or press Play to follow the relief from the riverbank to the last flock. Press Space to pause and the up and down arrows to step. Dragging the view pauses playback. Choose Orbit to leave.</p>
+<p>Tap <b>AD 113</b> to cycle through marble, cast photos and painted relief. Use <b>Plate</b> for the cast, St Andrews details and a side-by-side comparison with the reconstruction. <a href="plates.html" target="_blank" rel="noopener">Browse all 110 painted plates ↗</a></p>
+<hr><small>Drone · D</small><p>Choose a view of Rome below the scene, then drag to look around. The pale paving line marks the extended approach used for the camera. Fly with WASD or the arrow keys. E climbs, Q descends and Shift accelerates. On touch screens, steer with the stick and use the two arrows for height. Select Tour for a one-minute ascent. Drag or steer to take over at any point. Home returns to the aerial view. Escape restores your orbit view.</p>
+<p>Use the weather button to move the sun, play a full day or pause the crowd. Auto adjusts resolution after sustained slow frames. Light limits pixel count for flight. Fine favours detail for stills. Switch off Cinema lens to remove the focus effects, contact shadows and colour grade. Press H for an unobstructed view and H again to restore the controls.</p>
+<p>Press M for sound. Adjust the music in Atmosphere, or set it to zero to hear only the court and weather.</p>
+<hr><small>About the reconstruction</small>
+<p>AD 113 imagines the column on its dedication day. The spiral follows Cichorius’s cast plates. AI-assisted paintings suggest how missing carvings might have looked. Colours, joints, relief depth and scene positions are approximate. The four pedestal faces were modelled separately. Marble is a tonal study. The placement of the courtyard sculptures, people, streets and weather is imagined.</p>
+<p>The crowd uses reshaped heads and limbs from the CC0 MakeHuman hm08 mesh. The static statue adapts two Scan-the-World scans, <a href="https://zenodo.org/records/21377613" target="_blank" rel="noopener">Bust of Emperor Trajan</a> and <a href="https://zenodo.org/records/21648781" target="_blank" rel="noopener">Trajan at Tower Hill</a>, under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Fitted, reduced and gilded with a reconstructed globe and sceptre. A noncommercial interpretation.</p><a class="link" href="sources.html" target="_blank" rel="noopener">Sources and credits ↗</a><a class="link" href="methods.html" target="_blank" rel="noopener">How the reconstruction works ↗</a><p>Created by <a href="https://x.com/burconsult" target="_blank" rel="noopener">Burconsult</a>.</p></dialog>
+<dialog id="photo" aria-labelledby="photoTitle"><div id="pictures"></div><div class="row space"><span id="photoTitle"></span><button class="icon close" title="Close" data-i="close"></button></div></dialog>
+<section id="loader"><small>Rome · 12 May AD 113</small><h1>Trajan’s Column</h1><p class="edition">110 painted plates &nbsp;·&nbsp; 4 pedestal faces</p><progress id="loadProgress" value="0" max="5" aria-label="Loading scene"></progress><p id="loadState" aria-live="polite">Preparing the courtyard</p><a href="sources.html" target="_blank" rel="noopener">Read the sources ↗</a></section>
+<noscript><p style="position:fixed;z-index:999;top:40%;width:100%;background:#211d19;color:#f9eddd;text-align:center;padding:2rem">Enable JavaScript for the 3D visit. <a href="sources.html">Read the illustrated source guide</a>.</p></noscript>
+<script src="viewer.min.js"></script></body></html>

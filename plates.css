@@ -1,0 +1,98 @@
+*{box-sizing:border-box}
+:root{--ink:#28221d;--red:#813923;--hair:#33261533;--cream:#f7f2e9;--gold:#eac992;--night:#211b16;--display:Georgia,"Times New Roman",serif}
+body{background:var(--cream);color:var(--ink);margin:0;font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--red);text-underline-offset:.21em;text-decoration-thickness:1px;text-decoration-color:#964f3488}
+a:hover{text-decoration-color:currentColor}
+button,select{color:inherit;font:inherit;background:none;border:1px solid var(--hair);border-radius:30px;cursor:pointer;padding:0;min-width:44px;min-height:44px}
+button:disabled{opacity:.5;cursor:default}
+a:focus-visible,button:focus-visible,.picker:focus-within,#scroll:focus-visible{outline:3px solid #b86739;outline-offset:4px}
+select:focus,main:focus{outline:none}
+.skip{position:fixed;z-index:10;left:10px;top:-100px;padding:10px;background:white}
+.skip:focus{top:10px}
+p,h1,h2,h3,figure{margin:0}
+h1,h2,h3{font:400 1em/1.12 var(--display);letter-spacing:-.035em;text-wrap:balance}
+header,footer{background:var(--night);color:#faf0dd}
+.bar,main{width:min(1400px,91vw);margin:auto}
+header .bar{width:min(1260px,89vw);padding:20px 0}
+header nav{gap:clamp(18px,3vw,44px)}
+.bar,nav,.headline,figcaption,.tools,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bar{padding:22px 0;font-size:15px}
+.bar a{color:inherit;text-decoration:none}
+.bar a:hover{color:var(--gold)}
+.bar a:focus-visible,dialog button:focus-visible,#scroll:focus-visible{outline-color:var(--gold)}
+.word{display:inline-flex;gap:12px;align-items:center;letter-spacing:-.025em;font:26px var(--display);white-space:nowrap}
+.word img{width:43px;height:43px;border-radius:12px;border:1px solid #eac99280}
+.pill{border:1px solid #f6d9a963;border-radius:32px;display:inline-flex;padding:10px 20px;gap:13px;align-items:center;background:#fff2}
+.pill:hover{background:#ffffff24}
+.headline{padding:clamp(26px,3vw,49px) 0 24px}
+.label{font:650 12px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--red)}
+h1{font-size:clamp(40px,4.6vw,72px);margin-top:5px}
+.step{gap:8px}
+.step button{font-size:25px;line-height:1;width:46px;height:46px;padding-bottom:3px}
+.step button:enabled:hover,.picker:hover{border-color:var(--red);color:var(--red)}
+.picker{position:relative;display:flex;align-items:center;justify-content:space-between;padding:0 18px;gap:26px;min-height:46px;border:1px solid var(--hair);border-radius:30px;font-size:16px;font-variant-numeric:tabular-nums;background:#fffc}
+.picker span+span{position:relative;top:-3px;font-size:20px}
+select{position:absolute;inset:0;opacity:0;width:100%;height:100%;color:#211b16;background:#fff}
+.pair,.reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.65vw,28px)}
+.frame{position:relative;display:block;overflow:hidden;width:100%;aspect-ratio:1.64;background:#080706;color:white;border-radius:6px;border:0;cursor:zoom-in}
+.frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.frame img:not([src]){display:none}
+.enlarge{position:absolute;bottom:11px;right:11px;width:41px;height:41px;display:grid;place-items:center;border:1px solid #fff7;border-radius:100%;background:#1d1713d9}
+.enlarge svg{width:23px;height:23px}
+.frame:enabled:is(:hover,:focus-visible) .enlarge{color:#211b16;background:var(--gold)}
+figcaption{padding:11px 0;gap:8px;flex-wrap:wrap;font-size:15px}
+figcaption>span{font:clamp(18px,1.6vw,24px) var(--display);letter-spacing:-.02em}
+#status{color:var(--red)}
+.reading{border-top:1px solid var(--hair);grid-template-columns:1.65fr 1fr;gap:clamp(44px,7.5vw,130px);padding:32px 0 80px;margin-top:16px}
+aside{font-size:16px;color:#4d4136}
+.reading .label,aside p{margin:0 0 14px}
+#special{color:var(--ink)}
+article+article{border-top:1px solid var(--hair);padding-top:26px;margin-top:27px}
+h3{font-size:clamp(26px,2.5vw,37px);margin-bottom:11px}
+h3 span{color:var(--red)}
+article p{max-width:66ch}
+article .links{display:flex;flex-wrap:wrap;gap:11px 25px;margin-top:14px;font-size:15px}
+dialog{padding:0;border:1px solid #ffffff30;border-radius:10px;width:96vw;max-width:96vw;height:95vh;height:95dvh;max-height:none;background:#0d0b09;color:#fff1db}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#130e0be8}
+html:has(dialog[open]){overflow:hidden}
+.tools{padding:14px 18px 14px 25px;background:var(--night)}
+.tools h2{font-size:clamp(20px,2vw,32px)}
+.actions{gap:7px;flex:none}
+.actions button{font-size:15px;padding:0 18px;border-color:#fff6}
+.actions button:enabled:hover,.actions button[aria-pressed=true]{background:var(--gold);color:var(--night)}
+.actions #close{font-size:29px;line-height:1;padding:0}
+#scroll{flex:1;display:grid;overflow:auto;overscroll-behavior:contain}
+#scroll:focus-visible{outline-offset:-3px}
+#detail{width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;cursor:zoom-in}
+#scroll.full #detail{width:auto;height:auto;margin:auto;max-width:none;max-height:none;cursor:zoom-out}
+@media(max-width:810px){
+ .bar{gap:16px}
+ header nav{gap:16px}
+ .reading{grid-template-columns:1fr;gap:30px}
+ aside{border-top:1px solid var(--hair);padding-top:25px}
+ .tools{flex-direction:column;gap:13px;padding:11px}
+}
+@media(max-width:720px){
+ .bar,.headline{gap:12px;flex-wrap:wrap}
+ header .bar,.headline{flex-direction:column;align-items:flex-start}
+ .bar,header .bar{padding:16px 0;font-size:14px;width:91vw}
+ .word{font-size:23px;gap:10px}
+ .word img{width:37px;height:37px}
+ header nav{width:100%;gap:10px;justify-content:flex-start;flex-wrap:wrap}
+ header nav a{display:flex;align-items:center;min-height:44px}
+ header .pill{padding:8px 12px;margin-left:auto;gap:6px}
+ .step{width:100%}
+ .picker{flex:1}
+ .pair{grid-template-columns:1fr}
+ .headline{padding:21px 0 19px}
+ figcaption{font-size:14px}
+ .enlarge{bottom:7px;right:7px;width:35px;height:35px}
+ .reading{padding:24px 0 45px}
+ .actions button{font-size:14px;padding:0 12px}
+}
+@media(max-width:360px){
+ .bar,header .bar,.actions button,figcaption{font-size:13px}
+ .actions button{padding:0 8px}
+ header .pill{padding:8px 10px}
+}

@@ -1,0 +1,1933 @@
+{
+ "4": {
+  "source": {
+   "sha256": "533d84e4b31c36a7afc13ae847a622283eceebd62208a41df72eae0dc502ee4b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/004_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_IV.jpg/960px-004_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_IV.jpg",
+   "size": [
+    960,
+    630
+   ]
+  },
+  "master": {
+   "sha256": "f0b7b0de00aafcd6a3a643f87cee4f24f1fd5f77e2d27a5a7d67f3a1c68edbde",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/004_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_IV.jpg",
+   "size": [
+    2000,
+    1312
+   ]
+  }
+ },
+ "5": {
+  "source": {
+   "sha256": "5006d88937eeb07c37d1839636419d5ad093c3cf263acc35e63486550e5ebb65",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/005_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_V.jpg/960px-005_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_V.jpg",
+   "size": [
+    960,
+    1411
+   ]
+  },
+  "master": {
+   "sha256": "933e73992abc25b574773b53c8bcee4f150d36744b205fa0ee4f3f4379d03835",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/005_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_V.jpg",
+   "size": [
+    1361,
+    2000
+   ]
+  }
+ },
+ "6": {
+  "source": {
+   "sha256": "836b13358e4879d806567a4cac8b5a72f00ea576f71443bbf6a46b7d3e03b6d9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/006_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VI.jpg",
+   "size": [
+    2000,
+    1162
+   ]
+  },
+  "master": null
+ },
+ "7": {
+  "source": {
+   "sha256": "f111c65eca95cae13fb3168a5f9ab262030c5df5bfa1b0733a8d3a60b2f2ee6e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/007_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VII.jpg/960px-007_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VII.jpg",
+   "size": [
+    960,
+    533
+   ]
+  },
+  "master": {
+   "sha256": "3562e27b6dd4e56df37a691c82643d7b1842bd251285792792601f2f2d7880ab",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/007_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VII.jpg",
+   "size": [
+    2000,
+    1110
+   ]
+  }
+ },
+ "8": {
+  "source": {
+   "sha256": "e4188a7843692b1b4e0706e80acccd87ee5eb18f78327f829cca21e79cbfd5b2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/008_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_VIII.jpg",
+   "size": [
+    2000,
+    1344
+   ]
+  },
+  "master": null
+ },
+ "9": {
+  "source": {
+   "sha256": "b2f5d73eff68ae68c8cf569ea3379a470980e41cc201898d3d14f6a945418739",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/009_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_IX.jpg",
+   "size": [
+    2000,
+    1191
+   ]
+  },
+  "master": null
+ },
+ "10": {
+  "source": {
+   "sha256": "d4adbf8cd6c894b9a177e9fac99465ad47a704ea621bfcdde81cc155008ffd8f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/010_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_X.jpg",
+   "size": [
+    2000,
+    945
+   ]
+  },
+  "master": null
+ },
+ "11": {
+  "source": {
+   "sha256": "10a694dce29359037fdc427bcd6a8a50bea86a77db0b3a17b1157fce27d19584",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/011_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XI.jpg/960px-011_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XI.jpg",
+   "size": [
+    960,
+    487
+   ]
+  },
+  "master": {
+   "sha256": "6512003ea36b0f7cb25b2546f7b4b869f97827eda1c2b110ebabff1e4706f5c6",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/011_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XI.jpg",
+   "size": [
+    2000,
+    1014
+   ]
+  }
+ },
+ "12": {
+  "source": {
+   "sha256": "0d98a095b63d23b619a432be70909dd9cab1e428f517ddd95154ae62d8efac01",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/012_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XII.jpg/960px-012_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XII.jpg",
+   "size": [
+    960,
+    431
+   ]
+  },
+  "master": {
+   "sha256": "e759a010360873ab53da72bccf200d3f38a19d620867f6517790af1d6fca23c2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/012_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XII.jpg",
+   "size": [
+    2000,
+    898
+   ]
+  }
+ },
+ "13": {
+  "source": {
+   "sha256": "e4774babfac03eb161b625b3854da69a82a3383b59911f9d1e7672ed3cfed56f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/013_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIII.jpg/960px-013_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIII.jpg",
+   "size": [
+    960,
+    432
+   ]
+  },
+  "master": {
+   "sha256": "a49e1d583853f15bc9348528a4cb2afd4ea853be091ab5f38fa2c14b5ac06e97",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/013_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIII.jpg",
+   "size": [
+    2000,
+    900
+   ]
+  }
+ },
+ "14": {
+  "source": {
+   "sha256": "a65383724f8e771b5697bacb8d7e3bbb97b9d5b052ed41eb6036a982abcf42f5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/014_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIV.jpg/960px-014_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIV.jpg",
+   "size": [
+    960,
+    412
+   ]
+  },
+  "master": {
+   "sha256": "d9f075a14f1d9442f62444286ddcdf5e34df23442f848eae209dbd42b4929478",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/014_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIV.jpg",
+   "size": [
+    2000,
+    858
+   ]
+  }
+ },
+ "15": {
+  "source": {
+   "sha256": "110c299458dc477fad5081a8ad8e29a5267bf5afd8f2a9390f12e7507fe7aebc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/015_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XV.jpg/960px-015_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XV.jpg",
+   "size": [
+    960,
+    484
+   ]
+  },
+  "master": {
+   "sha256": "b8031419f5f95f1a7c52ed8020ca9138202336ba5d18e35b43cb9562f7935940",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/015_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XV.jpg",
+   "size": [
+    2000,
+    1009
+   ]
+  }
+ },
+ "16": {
+  "source": {
+   "sha256": "f6e075aa2bfcf0fd269856031497c382c0d10020702201ce671868ce9da33951",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/016_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVI.jpg/960px-016_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVI.jpg",
+   "size": [
+    960,
+    496
+   ]
+  },
+  "master": {
+   "sha256": "824275eed02839fc27cbf202ab3e53b03a6e77ed75d9aaaa3bf84e9839c6c38e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/016_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVI.jpg",
+   "size": [
+    2000,
+    1034
+   ]
+  }
+ },
+ "17": {
+  "source": {
+   "sha256": "3c59cc032eaca6470fa2f8891a2e2562b2a22ae924bebc8746e06b7b683170a0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/017_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVII.jpg/960px-017_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVII.jpg",
+   "size": [
+    960,
+    480
+   ]
+  },
+  "master": {
+   "sha256": "ca322e765035d395a7c030b7511f5279a4cfc017c23c55b5581df8d564e3220d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/017_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVII.jpg",
+   "size": [
+    2000,
+    999
+   ]
+  }
+ },
+ "18": {
+  "source": {
+   "sha256": "5e7ab4716d0a2c72d095643a6b7907e44c208fb3be2ec93bfa1ee756fccd317b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/018_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVIII.jpg/960px-018_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVIII.jpg",
+   "size": [
+    960,
+    619
+   ]
+  },
+  "master": {
+   "sha256": "53e7c81d5b74774a410a00d63fa217fca9ba5949b9133543f329b41b1c57c15b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/018_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XVIII.jpg",
+   "size": [
+    2000,
+    1290
+   ]
+  }
+ },
+ "19": {
+  "source": {
+   "sha256": "51e712d32f83db8122d6958643f66a50013a0815da28fceb0da833b08a277e21",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/019_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIX.jpg/960px-019_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIX.jpg",
+   "size": [
+    960,
+    485
+   ]
+  },
+  "master": {
+   "sha256": "2c92d0ff232ce5237bccde1c9676b4abc2c9f27277ca82496b9a871712291b2e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/019_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XIX.jpg",
+   "size": [
+    2000,
+    1010
+   ]
+  }
+ },
+ "20": {
+  "source": {
+   "sha256": "1c495519d556db5d8eaf9a68928ad11f51bbcb1ae4963629177f8711726b5809",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/020_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XX.jpg/960px-020_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XX.jpg",
+   "size": [
+    960,
+    446
+   ]
+  },
+  "master": {
+   "sha256": "51f768f6b0931ee6565cef65afcc31da8042cf7c0c6a690575710a0e78227c75",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/020_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XX.jpg",
+   "size": [
+    2000,
+    929
+   ]
+  }
+ },
+ "21": {
+  "source": {
+   "sha256": "9020248b754075fed13fce946fa59d844a266d4f21f8f74ccf7feda404e3f1b5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/021_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXI.jpg/960px-021_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXI.jpg",
+   "size": [
+    960,
+    464
+   ]
+  },
+  "master": {
+   "sha256": "c2d67dfad330ac053da77efc75aa64249fd422847c98fa9803c0c3506fafde61",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/021_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXI.jpg",
+   "size": [
+    2000,
+    966
+   ]
+  }
+ },
+ "22": {
+  "source": {
+   "sha256": "44626c99b026341953d2579867c5f4c5ddbeb1c6ba1db09bf84a4209595ebd54",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/022_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXII.jpg/960px-022_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXII.jpg",
+   "size": [
+    960,
+    684
+   ]
+  },
+  "master": {
+   "sha256": "d66716d48dbb07d76a1c19aa618eefdeab50afc469e0312f75980ae70176ae5a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/022_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXII.jpg",
+   "size": [
+    2000,
+    1424
+   ]
+  }
+ },
+ "23": {
+  "source": {
+   "sha256": "15565dd8497bb5cfb0a4a832be3deee42cc123397b1fd17c82f9797d321fb9df",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/023_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIII.jpg/960px-023_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIII.jpg",
+   "size": [
+    960,
+    612
+   ]
+  },
+  "master": {
+   "sha256": "b3194c152e90993e408074ba1650b9416a7ff18d647fbf076992969261c256c2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/023_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIII.jpg",
+   "size": [
+    2000,
+    1274
+   ]
+  }
+ },
+ "24": {
+  "source": {
+   "sha256": "3da688df4930d58244d8e5ff5ad708e8f5b4361a6c3e2311986fccf59a97f304",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/024_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIV.jpg/960px-024_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIV.jpg",
+   "size": [
+    960,
+    689
+   ]
+  },
+  "master": {
+   "sha256": "9748edd20000fa405e75c87c5bfec89441d07aa8c0bfcfb352a61044808ef983",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/024_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIV.jpg",
+   "size": [
+    2000,
+    1436
+   ]
+  }
+ },
+ "25": {
+  "source": {
+   "sha256": "21fba5089e545be5ab4b7b8616d39b76eb90746b58e1af07af07249e9f616e3e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/025_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXV.jpg/960px-025_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXV.jpg",
+   "size": [
+    960,
+    611
+   ]
+  },
+  "master": {
+   "sha256": "9892e762989fd75163c2b9b9aa1668e6594868c6c57c6b1aa1ffecd011bf79e8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/025_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXV.jpg",
+   "size": [
+    2000,
+    1273
+   ]
+  }
+ },
+ "26": {
+  "source": {
+   "sha256": "f3eb42310d735c68cc67b2c647d734ccc640637d72c607f8eb29de0ee3da6bb3",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/026_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVI.jpg/960px-026_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVI.jpg",
+   "size": [
+    960,
+    489
+   ]
+  },
+  "master": {
+   "sha256": "6109388fffad6d28ee9a01f30cd7e1ba34c66a31cc5f265753298d87a22e5fdd",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/026_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVI.jpg",
+   "size": [
+    2000,
+    1018
+   ]
+  }
+ },
+ "27": {
+  "source": {
+   "sha256": "4ebde21485b9d8d4b69bfc821a5b8e181cc179d5d35fbde3da129c46f1feaee8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/027_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVII.jpg/960px-027_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVII.jpg",
+   "size": [
+    960,
+    513
+   ]
+  },
+  "master": {
+   "sha256": "8ff663f66c35f41fd41dd5935ecbe48401f5fe3f4dc05f8a1e1734376482b442",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/027_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVII.jpg",
+   "size": [
+    2000,
+    1068
+   ]
+  }
+ },
+ "28": {
+  "source": {
+   "sha256": "60c9b9d29d6126d31cbf67597f390c96b5d0b758fae7df2302888b0eade55896",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/028_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVIII.jpg/960px-028_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVIII.jpg",
+   "size": [
+    960,
+    597
+   ]
+  },
+  "master": {
+   "sha256": "5db0bdf5e0d800056adc29f1c6348bdffc5fb0c9edfbb9e462458bef8c0aec3f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/028_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXVIII.jpg",
+   "size": [
+    2000,
+    1243
+   ]
+  }
+ },
+ "29": {
+  "source": {
+   "sha256": "8f041e1c1ba81b9c9249e7f15c09828d4740f4615f8b66f9715e3dbfc0291691",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/029_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIX.jpg/960px-029_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIX.jpg",
+   "size": [
+    960,
+    496
+   ]
+  },
+  "master": {
+   "sha256": "c1b33466dd617770ca4659750a82769587cd4c87d8c3da7518c216230d49a145",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/029_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXIX.jpg",
+   "size": [
+    2000,
+    1034
+   ]
+  }
+ },
+ "30": {
+  "source": {
+   "sha256": "e21d50057e499778f33036538745ee7e4c8809acc62d03c75196f9947fdbfad8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/030_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXX.jpg/960px-030_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXX.jpg",
+   "size": [
+    960,
+    543
+   ]
+  },
+  "master": {
+   "sha256": "088b8bc9532440e4bad7fbb7a3974320c7193bfc737b8f5669092320cca25a80",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/030_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXX.jpg",
+   "size": [
+    2000,
+    1131
+   ]
+  }
+ },
+ "31": {
+  "source": {
+   "sha256": "631bfee3e3b5816ea555c425f27426768f08c0db26543f94b444b33e58ca3e54",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/031_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXI.jpg/960px-031_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXI.jpg",
+   "size": [
+    960,
+    508
+   ]
+  },
+  "master": {
+   "sha256": "cfe8122bfd416eb8dfd44bc1aa9984bc3c70b7d904eab425c71e37fab5f28caf",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/031_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXI.jpg",
+   "size": [
+    2000,
+    1058
+   ]
+  }
+ },
+ "32": {
+  "source": {
+   "sha256": "449511ca7eb7fac4172b2a3852c968f5ef437150fdc8d85facb826e26c1c14fa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/032_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXII.jpg/960px-032_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXII.jpg",
+   "size": [
+    960,
+    535
+   ]
+  },
+  "master": {
+   "sha256": "521b0fa391989babdb6cf358232edc53e8cdc93567a307ca8fb8f984108b3100",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/032_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXII.jpg",
+   "size": [
+    2000,
+    1115
+   ]
+  }
+ },
+ "33": {
+  "source": {
+   "sha256": "fbcebb53ae113e380abf4bb9d501659490b2ae9cfb159596b9a08f8fd131f45d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/033_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIII.jpg/960px-033_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIII.jpg",
+   "size": [
+    960,
+    619
+   ]
+  },
+  "master": {
+   "sha256": "467e7da123bf190257639d12e5e7d6d8058dabafc9450911b87d07f283ed4cd1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/033_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIII.jpg",
+   "size": [
+    2000,
+    1289
+   ]
+  }
+ },
+ "34": {
+  "source": {
+   "sha256": "91c1b52f8f6df6dc96beb5ec7dbdf02136bdfd967dae1c041969542174cdde32",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/034_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIV.jpg/960px-034_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIV.jpg",
+   "size": [
+    960,
+    554
+   ]
+  },
+  "master": {
+   "sha256": "e31f0cf8de14aef9ef010a689ef6a3f63fd79fe183b679b0ef175f0c1a159239",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/034_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIV.jpg",
+   "size": [
+    2000,
+    1154
+   ]
+  }
+ },
+ "35": {
+  "source": {
+   "sha256": "022ef8a5408304fe336d394ab178b79b57e6d3f6349701d5335630f3dedb3d8f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/035_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXV.jpg/960px-035_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXV.jpg",
+   "size": [
+    960,
+    517
+   ]
+  },
+  "master": {
+   "sha256": "dd8d4f420e3e6054c818e474c05e21d28d514d894820eb09e82d95d3f09e33f1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/035_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXV.jpg",
+   "size": [
+    2000,
+    1077
+   ]
+  }
+ },
+ "36": {
+  "source": {
+   "sha256": "aa626a7dd7802f8688501016d10d969702a20008c4fd37f375511b13c5420232",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/036_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVI.jpg/960px-036_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVI.jpg",
+   "size": [
+    960,
+    495
+   ]
+  },
+  "master": {
+   "sha256": "00941d5f7d9a0f0cbb40bbe57406622255bcd3a9325743c57602a9939c84af29",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/036_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVI.jpg",
+   "size": [
+    2000,
+    1031
+   ]
+  }
+ },
+ "37": {
+  "source": {
+   "sha256": "552686deb8a55f8fd4d1965a32700d3206d85c7ad88fe54ef7a87f4482447a6f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/037_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVII.jpg/960px-037_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVII.jpg",
+   "size": [
+    960,
+    543
+   ]
+  },
+  "master": {
+   "sha256": "9b5fe7adf24279b8efaab05434226fbe3f635078c83c6f22cfc730f796606808",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/037_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVII.jpg",
+   "size": [
+    2000,
+    1132
+   ]
+  }
+ },
+ "38": {
+  "source": {
+   "sha256": "d54ac2c20a4da34ec1d408d68f63b1c5c0c826c1ea536bb88d9853578515e07f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/038_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVIII.jpg/960px-038_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVIII.jpg",
+   "size": [
+    960,
+    552
+   ]
+  },
+  "master": {
+   "sha256": "bb02d5712eb9888da98cf092038eca4038bd22900ca29861e33d0f4ab315a804",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/038_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXVIII.jpg",
+   "size": [
+    2000,
+    1151
+   ]
+  }
+ },
+ "39": {
+  "source": {
+   "sha256": "d9c704531ee8cd91c8cbcd4392b2a4461f0310d05dd958084da2c4f9b54e1bae",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/039_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIX.jpg/960px-039_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIX.jpg",
+   "size": [
+    960,
+    573
+   ]
+  },
+  "master": {
+   "sha256": "cf0eb7958810c8a8b675fe5b1c429906f54487ff03ead74b483df41553c27b60",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/039_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XXXIX.jpg",
+   "size": [
+    2000,
+    1193
+   ]
+  }
+ },
+ "40": {
+  "source": {
+   "sha256": "bf0ffd3805d5651331fb3f5aee8e9666444ef9412d34756b8c0aad509ba500ef",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/040_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XL.jpg/960px-040_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XL.jpg",
+   "size": [
+    960,
+    627
+   ]
+  },
+  "master": {
+   "sha256": "0473c1361e4e09e402062ccd8e9cf767e7ad666d47d7f3667a6c65ae5c633ff8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/040_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XL.jpg",
+   "size": [
+    2000,
+    1306
+   ]
+  }
+ },
+ "41": {
+  "source": {
+   "sha256": "7dcecb430a2af550c4bd01437b6c54a9791767e80234bd458be3e718dfaea872",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/041_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLI.jpg/960px-041_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLI.jpg",
+   "size": [
+    960,
+    555
+   ]
+  },
+  "master": {
+   "sha256": "de6ea23fed46abae365526abfbec9acd578d5510fefebd1e6c29ea80d54ee3d1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/041_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLI.jpg",
+   "size": [
+    2000,
+    1157
+   ]
+  }
+ },
+ "42": {
+  "source": {
+   "sha256": "35c9c1b894909ca8bb25097db12316438ef713a8a324a12eeba179244aad26b7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/042_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLII.jpg/960px-042_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLII.jpg",
+   "size": [
+    960,
+    479
+   ]
+  },
+  "master": {
+   "sha256": "da9591088b5fecbade196cf2759ea1ddec8174fff373909e9a4b974b50403957",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/042_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLII.jpg",
+   "size": [
+    2000,
+    997
+   ]
+  }
+ },
+ "43": {
+  "source": {
+   "sha256": "cd5baae0742aa00538436869352a14cf99cac5251032942900f2c08c708393f9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/043_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIII.jpg/960px-043_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIII.jpg",
+   "size": [
+    960,
+    494
+   ]
+  },
+  "master": {
+   "sha256": "8b4614af61a92a667de8f4e678b916f3c884e1ff1a05f7c592a58453da873194",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/043_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIII.jpg",
+   "size": [
+    2000,
+    1029
+   ]
+  }
+ },
+ "44": {
+  "source": {
+   "sha256": "046162e0655144a0d4da210d9cfa60d31f346786117a86ce94bbace8ee09b786",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/044_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIV.jpg/960px-044_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIV.jpg",
+   "size": [
+    960,
+    554
+   ]
+  },
+  "master": {
+   "sha256": "ac30205c123b782b4882fafb23f2550aa5669e7a68652b01e02c290c9fbdb58b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/044_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIV.jpg",
+   "size": [
+    2000,
+    1155
+   ]
+  }
+ },
+ "45": {
+  "source": {
+   "sha256": "8762101d3a4a53b32fa39aa22bcab9ab490c322af3c42abd78c8fd4be98ef2cd",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/045_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLV.jpg/960px-045_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLV.jpg",
+   "size": [
+    960,
+    562
+   ]
+  },
+  "master": {
+   "sha256": "3bba69f4cee22a8ec97d2b2de0d203db088e0daef728ac3db3687746a1e5a0b1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/045_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLV.jpg",
+   "size": [
+    2000,
+    1170
+   ]
+  }
+ },
+ "46": {
+  "source": {
+   "sha256": "bcdd5d0ea7f8dac08e01036d61031b55b8f781456b1b42eeddb7809ab248c72e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/046_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVI.jpg/960px-046_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVI.jpg",
+   "size": [
+    960,
+    537
+   ]
+  },
+  "master": {
+   "sha256": "d30ab3e5f001abc606d5d899f4a5294f192c4f1d78b9a5f448500bbdd8978308",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/046_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVI.jpg",
+   "size": [
+    2000,
+    1118
+   ]
+  }
+ },
+ "47": {
+  "source": {
+   "sha256": "83ee30a54e44e2727c8a96eb6134c71083dfe53186b15a9676d21801960bc44d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/047_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVII.jpg/960px-047_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVII.jpg",
+   "size": [
+    960,
+    488
+   ]
+  },
+  "master": {
+   "sha256": "ebf841e5a3da283ce1ba969e3c22fa58f7fa6d3ba94793e52a24bb24bdb77bf5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/047_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVII.jpg",
+   "size": [
+    2000,
+    1017
+   ]
+  }
+ },
+ "48": {
+  "source": {
+   "sha256": "129ac1a3e82b93d0036df27240b82541243f6a1f4d800c292aa0f969f545c99e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/048_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVIII.jpg/960px-048_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVIII.jpg",
+   "size": [
+    960,
+    522
+   ]
+  },
+  "master": {
+   "sha256": "94830407968cf378bf486fba757024ad128f916bdee20e8f770e1725dd9a55fa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/048_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLVIII.jpg",
+   "size": [
+    2000,
+    1088
+   ]
+  }
+ },
+ "49": {
+  "source": {
+   "sha256": "fa8f5746fd15a2e11f15f562523360578c3e8c98a0d3e423382bf2d05cd8e60e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/049_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIX.jpg/960px-049_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIX.jpg",
+   "size": [
+    960,
+    495
+   ]
+  },
+  "master": {
+   "sha256": "7778e31f3a6f3ff23d43310077a20b815967f9f3a20a040cf41b82df741e4c92",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/049_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XLIX.jpg",
+   "size": [
+    2000,
+    1031
+   ]
+  }
+ },
+ "50": {
+  "source": {
+   "sha256": "54fb0c8e94a7af853d3e72cd7e9e3cb7189a14699e346a0ae535a4d540a9e6e2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/050_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_L.jpg/960px-050_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_L.jpg",
+   "size": [
+    960,
+    445
+   ]
+  },
+  "master": {
+   "sha256": "58731339202111267a2b16c4f09a4675db2a6e8777ef2e46d77722af4c47cab8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/050_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_L.jpg",
+   "size": [
+    2000,
+    927
+   ]
+  }
+ },
+ "51": {
+  "source": {
+   "sha256": "af58284f085fb55d7aaccb56448e36ff9a7196a63aec5a3bb9bca89049ad86f3",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/051_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LI.jpg/960px-051_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LI.jpg",
+   "size": [
+    960,
+    507
+   ]
+  },
+  "master": {
+   "sha256": "52198fb46b2f38cf99790b230c16ccc551221884c4e2856b0303225efde59c82",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/051_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LI.jpg",
+   "size": [
+    2000,
+    1057
+   ]
+  }
+ },
+ "52": {
+  "source": {
+   "sha256": "24b28c24b9f2fe17c56cc2ce0bf5587db8b926584b01d21731eca339c01a6709",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/052_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LII.jpg/960px-052_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LII.jpg",
+   "size": [
+    960,
+    481
+   ]
+  },
+  "master": {
+   "sha256": "be1ee03960597e478d905541cddd23c7cb853ab1188eb914f5fc03371e57273d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/052_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LII.jpg",
+   "size": [
+    2000,
+    1003
+   ]
+  }
+ },
+ "53": {
+  "source": {
+   "sha256": "22a3f4c6dfe6894cf258e448be2d35ee7cf90af02189cee995eedeca67ad9594",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/053_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIII.jpg/960px-053_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIII.jpg",
+   "size": [
+    960,
+    482
+   ]
+  },
+  "master": {
+   "sha256": "44e470133b8c264c9ca2e609daa386c1f50e8d7176613a640ad9fed3d14b1e51",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/053_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIII.jpg",
+   "size": [
+    2000,
+    1004
+   ]
+  }
+ },
+ "54": {
+  "source": {
+   "sha256": "55d8a640678f4b09c79dd7f7f50e8a19fe1dce08e14a0c099b80030e2d91434f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/054_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIV.jpg/960px-054_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIV.jpg",
+   "size": [
+    960,
+    483
+   ]
+  },
+  "master": {
+   "sha256": "d985215f944dcba7a03a340b96ef6092cf0ab4c2c4309e977b4947c4b0b9f8e1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/054_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIV.jpg",
+   "size": [
+    2000,
+    1007
+   ]
+  }
+ },
+ "55": {
+  "source": {
+   "sha256": "16db76678a0e8ab780e688c4470cd0baf7ca9cbb9a1eede4b9c182be8d2a613a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/055_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LV.jpg",
+   "size": [
+    2000,
+    1292
+   ]
+  },
+  "master": null
+ },
+ "56": {
+  "source": {
+   "sha256": "6e75a40f24cc18b1ced344c6cfa76a07f0fc650bcd48bcb16c4b2f63001a61a1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/056_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVI.jpg/960px-056_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVI.jpg",
+   "size": [
+    960,
+    535
+   ]
+  },
+  "master": {
+   "sha256": "e8d4a98085ee239f0e56e7c2018d89f491aad1c12828076fce820ad968a6cbab",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/056_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVI.jpg",
+   "size": [
+    2000,
+    1114
+   ]
+  }
+ },
+ "57": {
+  "source": {
+   "sha256": "5997c819de962dffb4b83e5155ea895746d49823238cf086d8b30a1e39126405",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/057_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVII.jpg/960px-057_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVII.jpg",
+   "size": [
+    960,
+    576
+   ]
+  },
+  "master": {
+   "sha256": "775572490a943720e709fe55b5ee2d58e1877669f4f2bd278870faf6688c7194",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/057_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVII.jpg",
+   "size": [
+    2000,
+    1201
+   ]
+  }
+ },
+ "58": {
+  "source": {
+   "sha256": "b789478444999d896858b283d081f6bc84b9fc269d2629bfa6bfd3a45443b581",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/058_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVIII.jpg/960px-058_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVIII.jpg",
+   "size": [
+    960,
+    560
+   ]
+  },
+  "master": {
+   "sha256": "ce890aee36a07558b705939f66fba9bcb7a9db1a5261c60324697a79bdd78e66",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/058_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LVIII.jpg",
+   "size": [
+    2000,
+    1167
+   ]
+  }
+ },
+ "59": {
+  "source": {
+   "sha256": "71406d8e1db366047f11b828a8f8d833c9cdc2cc00fe9579b111f57c78e62f11",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/059_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIX.jpg/960px-059_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIX.jpg",
+   "size": [
+    960,
+    729
+   ]
+  },
+  "master": {
+   "sha256": "6fdbd5d109309da11368984c30e4e2adcdf67b6b77bc669668b82dec39395309",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/059_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LIX.jpg",
+   "size": [
+    2000,
+    1519
+   ]
+  }
+ },
+ "60": {
+  "source": {
+   "sha256": "eb97c3b60062f374da1aabd659749c1304a4cd14fbcc45540def498137474c94",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/060_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LX.jpg/960px-060_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LX.jpg",
+   "size": [
+    960,
+    728
+   ]
+  },
+  "master": {
+   "sha256": "30c955c9ed5cb973200a6bca665f031da38a324e7106b654d10e54df15dff0f9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/060_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LX.jpg",
+   "size": [
+    2000,
+    1516
+   ]
+  }
+ },
+ "61": {
+  "source": {
+   "sha256": "51bb5f9edcf9cdb9a64ff93c410a7dd8f980bfad586806f2d1d56411206aa99e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/061_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXI.jpg/960px-061_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXI.jpg",
+   "size": [
+    960,
+    481
+   ]
+  },
+  "master": {
+   "sha256": "c53be119d406499c582a0c982b14b9fd42c4ed1df5412c6936211f778fb2ece5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/061_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXI.jpg",
+   "size": [
+    2000,
+    1002
+   ]
+  }
+ },
+ "62": {
+  "source": {
+   "sha256": "8a8201c66709cfb09f7057c753927e957f6cbe740bf1762f91498e591db4a362",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/062_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXII.jpg/960px-062_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXII.jpg",
+   "size": [
+    960,
+    542
+   ]
+  },
+  "master": {
+   "sha256": "c88b7797ab1a34475f1b9bf1b1b09f8dbade14e68e9709c82f3b69478a863859",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/062_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXII.jpg",
+   "size": [
+    2000,
+    1130
+   ]
+  }
+ },
+ "63": {
+  "source": {
+   "sha256": "a125c76cf9940aeb64bae5ddd6e4d5a6b758c7e0c7cc88c179e20187e75bcdcc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg/960px-063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg",
+   "size": [
+    960,
+    478
+   ]
+  },
+  "master": {
+   "sha256": "70dc50d73f0ed8ccfe8da105bdb32c3c453410aa3414c3a44274d0e9b9ab03c0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/063_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIII.jpg",
+   "size": [
+    2000,
+    996
+   ]
+  }
+ },
+ "64": {
+  "source": {
+   "sha256": "4ec899d009a85b8a4b36a6aa2de0e4223b3b9b384e32484100317daadbe80121",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/064_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIV.jpg/960px-064_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIV.jpg",
+   "size": [
+    960,
+    569
+   ]
+  },
+  "master": {
+   "sha256": "d31487b30fb1534a28aba30814df6b433d804d6089f700d76f6f36f93b17b4b7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/064_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIV.jpg",
+   "size": [
+    2000,
+    1186
+   ]
+  }
+ },
+ "65": {
+  "source": {
+   "sha256": "2efe3def146d636539af930e36d8ebf370dc6bef19723dd16305a53de8eda38f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/065_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXV.jpg/960px-065_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXV.jpg",
+   "size": [
+    960,
+    458
+   ]
+  },
+  "master": {
+   "sha256": "21538ca71c440fbcd8010020f9f60c744e5db5e2a3ac9c90c7e73eaba8033f28",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/065_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXV.jpg",
+   "size": [
+    2000,
+    955
+   ]
+  }
+ },
+ "66": {
+  "source": {
+   "sha256": "9f11d287afa8eea1a04102518660633415f499fc7ebace5ed02a66c5c64b680f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/066_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVI.jpg/960px-066_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVI.jpg",
+   "size": [
+    960,
+    407
+   ]
+  },
+  "master": {
+   "sha256": "c9cd2335fe4a0ea2f0cf64ae03c6aa7b04067fa2b9dc3c122017fad9cd767054",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/066_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVI.jpg",
+   "size": [
+    2000,
+    847
+   ]
+  }
+ },
+ "67": {
+  "source": {
+   "sha256": "5a642044f0adaa3436d579bb93762ccb839ca55cf5936da5804a43de018fb2a2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/067_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVII.jpg/960px-067_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVII.jpg",
+   "size": [
+    960,
+    572
+   ]
+  },
+  "master": {
+   "sha256": "eb8cc55f566cad90064050e0747109e7111da20d33c086749e358ef63f9128bc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/067_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVII.jpg",
+   "size": [
+    2000,
+    1192
+   ]
+  }
+ },
+ "68": {
+  "source": {
+   "sha256": "ea4e0aaba455ad7c09bd258ee463eee941eed1e456c0d3e2a5385fc1ce1bc81c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/068_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXVIII.jpg",
+   "size": [
+    2000,
+    1061
+   ]
+  },
+  "master": null
+ },
+ "69": {
+  "source": {
+   "sha256": "1b2c28ce16945177440da38a9b518dd32313ad4b58b2e3d0430c0a0ed5de1f98",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/069_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIX.jpg/960px-069_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIX.jpg",
+   "size": [
+    960,
+    623
+   ]
+  },
+  "master": {
+   "sha256": "78d0565dce755e35da7cf86fab5d84bebdd9ce769d83ca046871c7b2b6bf7c24",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/069_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXIX.jpg",
+   "size": [
+    2000,
+    1297
+   ]
+  }
+ },
+ "70": {
+  "source": {
+   "sha256": "369f294e84bec516653f6041a67bbfd936a7e5870d33591f9fd7c19e313397eb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/070_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXX.jpg/960px-070_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXX.jpg",
+   "size": [
+    960,
+    614
+   ]
+  },
+  "master": {
+   "sha256": "d4324d3177e0e616088a25e5ac980e6efc56a609929a9842da186bb54f0e57a7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/070_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXX.jpg",
+   "size": [
+    2000,
+    1279
+   ]
+  }
+ },
+ "71": {
+  "source": {
+   "sha256": "b06f0ffef26df81130e61607adfba1a51d6a6b9c90ab9d18af7122389bb3ede0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/071_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXI.jpg/960px-071_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXI.jpg",
+   "size": [
+    960,
+    667
+   ]
+  },
+  "master": {
+   "sha256": "13634fdee728fff35e4686a2fc0863f94843c822990a86c66fe97c8aa2a6dca7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/071_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXI.jpg",
+   "size": [
+    2000,
+    1389
+   ]
+  }
+ },
+ "72": {
+  "source": {
+   "sha256": "0456c46a7bc5d71075160e11ea7520aee52c5768b6eda7151e837d84fefdcbbc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/072_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXII.jpg/960px-072_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXII.jpg",
+   "size": [
+    960,
+    602
+   ]
+  },
+  "master": {
+   "sha256": "edfad9ad05729493d75edbec72dfb86d41f2c592fcdcee2f939cc05c54751e5f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/072_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXII.jpg",
+   "size": [
+    2000,
+    1254
+   ]
+  }
+ },
+ "73": {
+  "source": {
+   "sha256": "816fe637bbfa4a038ada3e5ebe0539e790b726d20b3fc8298c4d54224d168132",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/073_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIII.jpg/960px-073_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIII.jpg",
+   "size": [
+    960,
+    666
+   ]
+  },
+  "master": {
+   "sha256": "f5d8077e96621657427e6774152b5450ab7493e3e69870bafff6eca47fc0da9a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/073_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIII.jpg",
+   "size": [
+    2000,
+    1388
+   ]
+  }
+ },
+ "74": {
+  "source": {
+   "sha256": "399d7d986d75730d40a105164d97a64649da170f4fe0b19611ab88ac0b026031",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/074_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIV.jpg/960px-074_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIV.jpg",
+   "size": [
+    960,
+    599
+   ]
+  },
+  "master": {
+   "sha256": "2f2e2ee9601e743538deba4377e2273ca9341f82703cbe32dba5f1f10f018ed0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/074_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIV.jpg",
+   "size": [
+    2000,
+    1248
+   ]
+  }
+ },
+ "75": {
+  "source": {
+   "sha256": "39f8fa89507e6743d8655f4b6bb46afe6428feb28c385eaa367635b26cdc7562",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/075_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXV.jpg/960px-075_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXV.jpg",
+   "size": [
+    960,
+    627
+   ]
+  },
+  "master": {
+   "sha256": "90221f6691f26846f38e979c0d9346d63d4f8333135516a155cee7abfac777f2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/075_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXV.jpg",
+   "size": [
+    2000,
+    1307
+   ]
+  }
+ },
+ "76": {
+  "source": {
+   "sha256": "864caec222b4de9c197110c6d7426d435da4c0330a5077d5be0075a67a3ef894",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/076_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVI.jpg/960px-076_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVI.jpg",
+   "size": [
+    960,
+    564
+   ]
+  },
+  "master": {
+   "sha256": "184bbeac2a357aca44146bd58b746395231403d4785c92a6f22040521e83ce36",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/076_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVI.jpg",
+   "size": [
+    2000,
+    1176
+   ]
+  }
+ },
+ "77": {
+  "source": {
+   "sha256": "07f2bda86355ee6ff1451d3f76492852678fb649177df5e9ea93e7a6a76d7a52",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/077_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVII.jpg/960px-077_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVII.jpg",
+   "size": [
+    960,
+    564
+   ]
+  },
+  "master": {
+   "sha256": "91524e14696f3e65b5cbefe9e9174f824d2e9b67ec6047629bef837ef6d36d6f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/077_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVII.jpg",
+   "size": [
+    2000,
+    1175
+   ]
+  }
+ },
+ "78": {
+  "source": {
+   "sha256": "2288902de5951fec7adabe38491536165f859b34b0df689c21e8d579bccc52c5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/078_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVIII.jpg/960px-078_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVIII.jpg",
+   "size": [
+    960,
+    517
+   ]
+  },
+  "master": {
+   "sha256": "2fcbe51fe895ef0ce33ed8ab5e8fc9bcba34e78b3ebf42110d3043b7359bd8c8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/078_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXVIII.jpg",
+   "size": [
+    2000,
+    1078
+   ]
+  }
+ },
+ "79": {
+  "source": {
+   "sha256": "3d915c1e1dcd964aab902a99573fedf6910f6dfc3c7c34ed215fc78bf3619dab",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/079_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIX.jpg/960px-079_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIX.jpg",
+   "size": [
+    960,
+    562
+   ]
+  },
+  "master": {
+   "sha256": "3969570504fb59f2d28cb87a54928caaf0a8b61c10e058989cffc1dfe41d4272",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/079_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXIX.jpg",
+   "size": [
+    2000,
+    1171
+   ]
+  }
+ },
+ "80": {
+  "source": {
+   "sha256": "213fe841a660fb96657b47488f353354b59d62c0cdb66d2eb8ba75d07b561cde",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/080_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXX.jpg/960px-080_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXX.jpg",
+   "size": [
+    960,
+    530
+   ]
+  },
+  "master": {
+   "sha256": "4270cf6e23a7963bc373c26584bf9f967a9c7cc5230cc983c89bc716709861d0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/080_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXX.jpg",
+   "size": [
+    2000,
+    1104
+   ]
+  }
+ },
+ "81": {
+  "source": {
+   "sha256": "f69ed4f35c408bbe2085479137c7a50b1b464f85002afdffcc6bf299572bbdfc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/081_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXI.jpg/960px-081_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXI.jpg",
+   "size": [
+    960,
+    529
+   ]
+  },
+  "master": {
+   "sha256": "8e0094dfeed8494b764db81f131a03c4f76e45057dc7009f30a4c7dec38afeab",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/081_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXI.jpg",
+   "size": [
+    2000,
+    1103
+   ]
+  }
+ },
+ "82": {
+  "source": {
+   "sha256": "711d16ac65148f3b574ba7dbbc6b20c7b9bbdd923ddf3453399dc38b4ea12673",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/082_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXII.jpg/960px-082_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXII.jpg",
+   "size": [
+    960,
+    536
+   ]
+  },
+  "master": {
+   "sha256": "364e5ce1ac2593efd4503b25189e64051af6f115c184c9dcd8a93dcbea31c9ce",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/082_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXII.jpg",
+   "size": [
+    2000,
+    1117
+   ]
+  }
+ },
+ "83": {
+  "source": {
+   "sha256": "7ad8f62c36840feca9e1590a3a9a36c9ca4391642c11bd8f3b61a86c0bb7a1a9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/083_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIII.jpg/960px-083_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIII.jpg",
+   "size": [
+    960,
+    505
+   ]
+  },
+  "master": {
+   "sha256": "b975c78a60025d3f2f0e67d9d3a22b79b1909748edd248a8c8ecb9e08fa73f0f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/083_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIII.jpg",
+   "size": [
+    2000,
+    1052
+   ]
+  }
+ },
+ "84": {
+  "source": {
+   "sha256": "91c70f2e16a2c5a77eb78ccfc075a8ff6d1ed93d73d5cc541a7ea10e981532a7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/084_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIV.jpg/960px-084_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIV.jpg",
+   "size": [
+    960,
+    568
+   ]
+  },
+  "master": {
+   "sha256": "d91b4e1d0fceddbfe1cf9269500f030238b7d77915cc52261f61e7c1bb645091",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/084_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIV.jpg",
+   "size": [
+    2000,
+    1184
+   ]
+  }
+ },
+ "85": {
+  "source": {
+   "sha256": "c4972fce2212a6da7d2098e27aca521e05dae2d87b35b013983f4213498b3b42",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/085_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXV.jpg/960px-085_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXV.jpg",
+   "size": [
+    960,
+    617
+   ]
+  },
+  "master": {
+   "sha256": "d24c07a52ba0fc2441a71bac2893fb45bd3a8e66255936e5062bc2e218af4df0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/085_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXV.jpg",
+   "size": [
+    2000,
+    1286
+   ]
+  }
+ },
+ "86": {
+  "source": {
+   "sha256": "9ee9da46d972c610c4be29627840ec0c1879497a2aa2046b8a46aceacbfa4664",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/086_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVI.jpg/960px-086_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVI.jpg",
+   "size": [
+    960,
+    479
+   ]
+  },
+  "master": {
+   "sha256": "2201d0be3cd27f24f80b303de3aaf340b9f88d7178200b9d2b572cff60de5c28",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/086_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVI.jpg",
+   "size": [
+    2000,
+    998
+   ]
+  }
+ },
+ "87": {
+  "source": {
+   "sha256": "3684fd46b000c441a38c3adfe98215b7966ae5b55dc379e4f52cf2888b954bca",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/087_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVII.jpg/960px-087_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVII.jpg",
+   "size": [
+    960,
+    654
+   ]
+  },
+  "master": {
+   "sha256": "7268dc126d831063d07f79614154000567f6d626fc98ceb29c7bfb42d2221728",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/087_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVII.jpg",
+   "size": [
+    2000,
+    1362
+   ]
+  }
+ },
+ "88": {
+  "source": {
+   "sha256": "0e7113ac85fe61ad619111a06e203b2e344b5393c0016e9b1c0842714f36a268",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/088_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVIII.jpg/960px-088_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVIII.jpg",
+   "size": [
+    960,
+    632
+   ]
+  },
+  "master": {
+   "sha256": "6d63192b9863c715f7155cad2be8bdada6ffabef7a8d88768adbbdbcb076c244",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/088_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXVIII.jpg",
+   "size": [
+    2000,
+    1317
+   ]
+  }
+ },
+ "89": {
+  "source": {
+   "sha256": "02c38f67f1874f3c74775d31abee0a5adc4fab3caefc913762a545b6a6fffbaa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/089_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIX.jpg/960px-089_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIX.jpg",
+   "size": [
+    960,
+    564
+   ]
+  },
+  "master": {
+   "sha256": "020683e6f0b46f3d81986884152e734fba73c5cbf1812d4a84b7777b4ca2b911",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/089_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_LXXXIX.jpg",
+   "size": [
+    2000,
+    1175
+   ]
+  }
+ },
+ "90": {
+  "source": {
+   "sha256": "522d643897c2722ec663ed1b8dc41e1e71c8c99243b0e0d2ba753df99ad1d405",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/090_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XC.jpg/960px-090_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XC.jpg",
+   "size": [
+    960,
+    630
+   ]
+  },
+  "master": {
+   "sha256": "f098d635583b23d1c33e126f268444d593579a131ec947576de7a14983743d11",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/090_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XC.jpg",
+   "size": [
+    2000,
+    1312
+   ]
+  }
+ },
+ "91": {
+  "source": {
+   "sha256": "fe3cc920a4d9035a0d7a7cf332be5da4bdd39bd5b4e69071a1f0a6b06c988918",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/091_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCI.jpg/960px-091_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCI.jpg",
+   "size": [
+    960,
+    524
+   ]
+  },
+  "master": {
+   "sha256": "d39791008fa6d7e913a243fbff94ba0b4e71bf4afb446b649ff7d76440729f26",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/091_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCI.jpg",
+   "size": [
+    2000,
+    1091
+   ]
+  }
+ },
+ "92": {
+  "source": {
+   "sha256": "5c7ba3a1d296c8da59271b4e33b7fa4c7e0f221c456ea7d4e90e5cf3a7287716",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/092_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCII.jpg/960px-092_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCII.jpg",
+   "size": [
+    960,
+    453
+   ]
+  },
+  "master": {
+   "sha256": "fc279f541d9e3e726ebf0bd42e51b6f37611ad104498a7a7723917b522148dbf",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/092_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCII.jpg",
+   "size": [
+    2000,
+    944
+   ]
+  }
+ },
+ "93": {
+  "source": {
+   "sha256": "a4fb67cf99a082e29696d6eb36da3af9cd0418d0389ae750c57413a258fa036c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/093_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIII.jpg/960px-093_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIII.jpg",
+   "size": [
+    960,
+    451
+   ]
+  },
+  "master": {
+   "sha256": "e468692098a046cd5ba3f30ad9407c301083b01ae68a50869a610ab0f16caa86",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/093_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIII.jpg",
+   "size": [
+    2000,
+    940
+   ]
+  }
+ },
+ "94": {
+  "source": {
+   "sha256": "a0ca88145a581875f54a2ff74c9ff93fb8ff55dc750104a6dcbfdcc439b0ce4e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/094_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIV.jpg/960px-094_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIV.jpg",
+   "size": [
+    960,
+    474
+   ]
+  },
+  "master": {
+   "sha256": "a929ffb9228a6083c4ebf939bd75dfc3a7bc93bab9520a89f33a3d8121662fbb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/094_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIV.jpg",
+   "size": [
+    2000,
+    987
+   ]
+  }
+ },
+ "95": {
+  "source": {
+   "sha256": "80a0e0cdf313d817891c244f5d7ffae7132e90e266928b38674f0940efbd29c6",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/095_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCV.jpg/960px-095_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCV.jpg",
+   "size": [
+    960,
+    455
+   ]
+  },
+  "master": {
+   "sha256": "2d19dba7381a36ae9e302755501b6365f35166730720de669cd0cf524b20b89b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/095_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCV.jpg",
+   "size": [
+    2000,
+    948
+   ]
+  }
+ },
+ "96": {
+  "source": {
+   "sha256": "b5d64e01f230181c445a46dbd2973a93f18d5421eb7f20b397d0a9f51bfbfd5b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/096_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVI.jpg/960px-096_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVI.jpg",
+   "size": [
+    960,
+    472
+   ]
+  },
+  "master": {
+   "sha256": "bd65998b801fceddfc60cdcaf2a48b0b7d080057685647cd7f543fc991cd17c8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/096_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVI.jpg",
+   "size": [
+    2000,
+    983
+   ]
+  }
+ },
+ "97": {
+  "source": {
+   "sha256": "24e892ff42a32f1f7ab217e9d5ad896e65fdbac028fbc23c53a1c525ab0a5692",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/097_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVII.jpg/960px-097_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVII.jpg",
+   "size": [
+    960,
+    609
+   ]
+  },
+  "master": {
+   "sha256": "6a356dd4439501fad2b316133aeb87137a99ea869f555e30da36ab37af548deb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/097_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVII.jpg",
+   "size": [
+    2000,
+    1268
+   ]
+  }
+ },
+ "98": {
+  "source": {
+   "sha256": "4ae2674bc17d6dd43b0c6418ddfd564dfa88f13fefa3a4cb240a9412030bdcaa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/098_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVIII.jpg/960px-098_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVIII.jpg",
+   "size": [
+    960,
+    552
+   ]
+  },
+  "master": {
+   "sha256": "c8878563eec5f6dff5ad1b659732b7d27aebce305dea9ea99d0ea6a5962fa0db",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/098_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCVIII.jpg",
+   "size": [
+    2000,
+    1150
+   ]
+  }
+ },
+ "99": {
+  "source": {
+   "sha256": "91853d33c18bdd3f3ad2c60e3df7d49ab31e31a2073321463e5755d3235ceffa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/099_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIX.jpg/960px-099_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIX.jpg",
+   "size": [
+    960,
+    582
+   ]
+  },
+  "master": {
+   "sha256": "5019f245f964e86da343f03974ba610eae660655812ff8c64dc08f297b6bf844",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/099_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_XCIX.jpg",
+   "size": [
+    2000,
+    1212
+   ]
+  }
+ },
+ "100": {
+  "source": {
+   "sha256": "a8f96c68610ff9768cff9946b8aea72c12536e6241b4e5a8dd20e57ac67c854c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/100_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_C.jpg/960px-100_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_C.jpg",
+   "size": [
+    960,
+    495
+   ]
+  },
+  "master": {
+   "sha256": "7cb6d6901954e315967ce2d5adc03cb0941a6c52a653d2c0c3ee73e69c9f76f1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/100_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_C.jpg",
+   "size": [
+    2000,
+    1031
+   ]
+  }
+ },
+ "101": {
+  "source": {
+   "sha256": "1c102f23f4f5ed528afbeb3c79c91c4af2610e0eb66ba60de9b7b37c99222536",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/101_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CI.jpg/960px-101_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CI.jpg",
+   "size": [
+    960,
+    783
+   ]
+  },
+  "master": {
+   "sha256": "4e0d74f04ed31d0e0f9181ef004d61ec5f3d405b644bf5ea71540047b29f9e5c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/101_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CI.jpg",
+   "size": [
+    2000,
+    1632
+   ]
+  }
+ },
+ "102": {
+  "source": {
+   "sha256": "bb4c349475302d859120326e1c66e0aa925713ad891a9f51247eeb87fb95b09e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/102_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CII.jpg/960px-102_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CII.jpg",
+   "size": [
+    960,
+    671
+   ]
+  },
+  "master": {
+   "sha256": "0ca5869aedabca730e80373f407b4dfc0740d2cb2ae2f3202f105f357b18e475",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/102_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CII.jpg",
+   "size": [
+    2000,
+    1397
+   ]
+  }
+ },
+ "103": {
+  "source": {
+   "sha256": "b6066b7190b525d1977ddaed8b8cf25bf3a2b5df6763e8f068ca22e2cf411678",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/103_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIII.jpg/960px-103_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIII.jpg",
+   "size": [
+    960,
+    673
+   ]
+  },
+  "master": {
+   "sha256": "89ca965ac7fcdf1c8383bc1d9ccd36017a15e5feb717807e03247c430a797833",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/103_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIII.jpg",
+   "size": [
+    2000,
+    1403
+   ]
+  }
+ },
+ "104": {
+  "source": {
+   "sha256": "59f27a70bd8f1b03ee430f9d3665a577a1e4bb4f628037d9c9fb931333907342",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/104_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIV.jpg/960px-104_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIV.jpg",
+   "size": [
+    960,
+    628
+   ]
+  },
+  "master": {
+   "sha256": "1d560013877a728ca77b8469455314ae44bacf4bfc3ec1b8dc800f16688117db",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/104_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIV.jpg",
+   "size": [
+    2000,
+    1309
+   ]
+  }
+ },
+ "105": {
+  "source": {
+   "sha256": "64ac1a370c03d77fec9936d11263e9383ca97b0a1341bb6d758b6bd00741398d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/105_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CV.jpg/960px-105_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CV.jpg",
+   "size": [
+    960,
+    602
+   ]
+  },
+  "master": {
+   "sha256": "669353d7e36d3779f67ba16c87fa46ed381d9bd71288bcda8807d4427494efbc",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/105_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CV.jpg",
+   "size": [
+    2000,
+    1255
+   ]
+  }
+ },
+ "106": {
+  "source": {
+   "sha256": "c93b93237a957ba8944c774a5bca6b1ea9bd9ee0456f997c0ef008b7c060efd1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/106_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVI.jpg",
+   "size": [
+    2000,
+    1288
+   ]
+  },
+  "master": null
+ },
+ "107": {
+  "source": {
+   "sha256": "45b41a8637760f6fdb8ab66acf90c994401442660baa01545059bebf95da9db4",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg/960px-107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg",
+   "size": [
+    960,
+    763
+   ]
+  },
+  "master": {
+   "sha256": "57f79206ab785f44c3b19d420a94f3e0bf21e03bec0d7ae95d05decbb96e18f0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/107_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVII.jpg",
+   "size": [
+    2000,
+    1589
+   ]
+  }
+ },
+ "108": {
+  "source": {
+   "sha256": "86f492bb6006f0d8576415e0ef9ed09a447fbf4e66b3455030c318efda9435eb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/108_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVIII.jpg/960px-108_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVIII.jpg",
+   "size": [
+    960,
+    622
+   ]
+  },
+  "master": {
+   "sha256": "d036fa2c8f992edfa7b2948f8db0c1e751578f58a36ced2cbf4604e745d3a4a9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/108_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CVIII.jpg",
+   "size": [
+    2000,
+    1296
+   ]
+  }
+ },
+ "109": {
+  "source": {
+   "sha256": "72e6bc7888e1cdf41b5e70506225ecdfed9aaa171b4dad0f82b60c733684dd14",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/109_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIX.jpg/960px-109_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIX.jpg",
+   "size": [
+    960,
+    614
+   ]
+  },
+  "master": {
+   "sha256": "cc528f919d9e2f955e59eea56a73da382c1c75c7f6ed3ba630cf50745a209494",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/109_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CIX.jpg",
+   "size": [
+    2000,
+    1279
+   ]
+  }
+ },
+ "110": {
+  "source": {
+   "sha256": "eb2c9cbe4729585a0665cff575693c9620a35df201c33d116150f57149decc33",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/110_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CX.jpg/960px-110_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CX.jpg",
+   "size": [
+    960,
+    742
+   ]
+  },
+  "master": {
+   "sha256": "dae429cf9af694a4f313012bb672f2835466464081956632532156e08a64147e",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/110_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CX.jpg",
+   "size": [
+    2000,
+    1546
+   ]
+  }
+ },
+ "111": {
+  "source": {
+   "sha256": "f219bb0c39f2d8a7abcacdd311dcdc3c7b2a61e3ed302562baed0644a9be5882",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/111_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXI.jpg/960px-111_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXI.jpg",
+   "size": [
+    960,
+    721
+   ]
+  },
+  "master": {
+   "sha256": "f22494fe43ac258dddaecb145c09b88f3116c23c13e7639a8d52f684599287e3",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/111_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXI.jpg",
+   "size": [
+    2000,
+    1502
+   ]
+  }
+ },
+ "112": {
+  "source": {
+   "sha256": "60f08f29032ef55215c98d3efac89a68e5f1c175696d8ac890012815edb6ced1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg/960px-112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg",
+   "size": [
+    960,
+    477
+   ]
+  },
+  "master": {
+   "sha256": "def5580a951c08f73dbd57a9ba6913b9aa3e42e40d0c2b7717357fb2f15b6d45",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/112_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXII.jpg",
+   "size": [
+    2000,
+    993
+   ]
+  }
+ },
+ "113": {
+  "source": {
+   "sha256": "f02f46f4a1707b0aa83a34ab9989ac3e4ad21ea4361ece610bf134041f8a09a9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/113_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXIII.jpg/960px-113_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXIII.jpg",
+   "size": [
+    960,
+    260
+   ]
+  },
+  "master": {
+   "sha256": "7a4c9034cae5e299e64ce9b3ff881a052d588c11a08787a27c327105f44f0eda",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/113_Conrad_Cichorius%2C_Die_Reliefs_der_Traianss%C3%A4ule%2C_Tafel_CXIII.jpg",
+   "size": [
+    2000,
+    541
+   ]
+  }
+ }
+}
