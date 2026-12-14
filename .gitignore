@@ -1,0 +1,21 @@
+# Local settings and credentials
+.DS_Store
+Thumbs.db
+.vercel/
+.env
+.env.*
+*.pem
+*.key
+# Development and test output
+node_modules/
+playwright-report/
+test-results/
+*.log
+# Keep the website separate from working files and social exports
+/work/
+/archive/
+*.blend
+*.blend1
+*.mp4
+*.mov
+*.zip
