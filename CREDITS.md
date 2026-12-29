@@ -22,11 +22,17 @@ The adapted sculpture remains under [Creative Commons Attribution-NonCommercial-
 - OpenAI image generation helped reconstruct the 110 painted shaft plates, four painted pedestal faces and [24 local repairs at joins](methods.html#joins). Paired projections from adjacent paintings informed each repair. The viewer selects a path through the overlap. The relief depth, colours and missing contours are inferred. [Two modern colour studies](sources.html#archives) informed the palette. No History in 3D footage or geometry is included.
 - On [plate LVII, scene LXXVIII](methods.html#victory), the swept hair and painted lettering are interpretive. **VIC. DAC.** illustrates a proposed reading by [John Hungerford Pollen, LXI, p. 150](https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/Trajans_Column/John_Pollen/Description/61%2A.html). [Simone Rambaldi, p. 32 after note 61 and fig. 42 on p. 33](https://www.classicocontemporaneo.eu/PDF/707.pdf#page=32) describes the writing as illegible.
 
+The [Parco archeologico del Colosseo’s English films](sources.html#films) supplied comparison times and modern interpretations. The [scene notes](sources.html#comparison-times) distinguish recognisable details from approximate group matches. No Ministry video or narration is included in this release.
+
 ## Visitors, sculptures and sound
 
 - [MakeHuman community hm08](https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/3dobjs/base.obj) supplied reshaped head, neck and limb fragments for the citizens. See [section C of the asset terms](https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.md) for the CC0 base mesh.
 - The Dacian sculptural studies use reshaped CC0 hm08 head and hand geometry and newly modelled drapery and hair. Their placement is an artistic choice. The sculptural and costume references are listed in [Life in the court](sources.html#court).
 - The viewer’s original score *Luna* and six environmental sound layers were synthesised locally. They use no third-party music, field recordings or voice samples.
+
+## Production
+
+Burconsult directed this reconstruction and reviewed the images, historical interpretations, framing and colour. GPT-6.3 Astra in Codex assisted with research organisation, software, camera paths, lighting, testing and documentation. The changing light, crowd movement and built surroundings are artistic approximations. See the [city notes](sources.html#rome).
 
 ## Software
 

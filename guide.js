@@ -69,3 +69,20 @@
   }
   revealIndex();
 })();
+
+// A timestamp may be opened in a new tab or reached by browser Back.
+(() => {
+  function revealNote() {
+    if (!/^#film-\d+$/.test(location.hash)) return;
+    const note = document.getElementById(location.hash.slice(1));
+    const list = note?.closest('.filmNotes');
+    if (!list) return;
+    list.open = true;
+    requestAnimationFrame(() => {
+      note.focus({preventScroll:true});
+      note.scrollIntoView({block:'start'});
+    });
+  }
+  window.addEventListener('hashchange', revealNote);
+  revealNote();
+})();

@@ -204,3 +204,13 @@ details[open] summary { margin-bottom: 10px }
   h2, h3, .eyebrow { break-after: avoid }
   figure, article, tr { break-inside: avoid }
 }
+.filmNotes ol{list-style:none;margin:0;padding:0}
+.filmNotes li{scroll-margin-block-start:64px;border-top:1px solid var(--hair);padding:1.2rem 1rem}
+.filmNotes li:target{background:#f5e5cb;box-shadow:inset 3px 0 var(--red)}
+.filmNotes li div{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.34rem}
+.filmNotes li span{color:var(--red);font-size:.86rem;font-weight:650;font-variant-numeric:tabular-nums}
+.filmNotes li b{font:1.4rem/1.24 var(--display)}
+.filmNotes li p{margin:.35rem 0 0}
+.filmNotes li p:last-child{font-size:.92rem;line-height:2}
+.note code{overflow-wrap:anywhere}
+@media(max-width:500px){.filmNotes li{padding:1rem .72rem}}
